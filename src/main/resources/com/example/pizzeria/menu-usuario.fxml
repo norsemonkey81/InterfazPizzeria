@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="400.0" minWidth="880.0" styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.MenuUsuarioController">
+    <children>
+        <BorderPane prefHeight="200.0" prefWidth="200.0">
+            <left>
+                <VBox fx:id="drawer" styleClass="fondoLat" BorderPane.alignment="CENTER">
+                    <children>
+                        <Button fx:id="btInicio" mnemonicParsing="false" onAction="#mostrarInicio" prefWidth="190.0" styleClass="botonLat" text="INICIO">
+                            <VBox.margin>
+                                <Insets bottom="10.0" />
+                            </VBox.margin>
+                        </Button>
+                        <Button fx:id="btCarta" mnemonicParsing="false" onAction="#mostrarCarta" prefWidth="190.0" styleClass="botonLat" text="CARTA">
+                            <VBox.margin>
+                                <Insets bottom="10.0" />
+                            </VBox.margin>
+                        </Button>
+                        <Button fx:id="btPedidos" mnemonicParsing="false" prefWidth="190.0" styleClass="botonLat" text="MIS PEDIDOS">
+                            <VBox.margin>
+                                <Insets bottom="10.0" />
+                            </VBox.margin>
+                        </Button>
+                        <Button fx:id="btPerfil" mnemonicParsing="false" prefWidth="190.0" styleClass="botonLat" text="MI PERFIL">
+                            <VBox.margin>
+                                <Insets bottom="10.0" />
+                            </VBox.margin>
+                        </Button>
+                        <Button fx:id="btVolver" mnemonicParsing="false" onAction="#regresar" prefWidth="190.0" styleClass="botonLat" text="CERRAR SESION">
+                            <VBox.margin>
+                                <Insets />
+                            </VBox.margin>
+                        </Button>
+                    </children>
+                    <BorderPane.margin>
+                        <Insets />
+                    </BorderPane.margin>
+                    <padding>
+                        <Insets top="120.0" />
+                    </padding>
+                </VBox>
+            </left>
+            <top>
+                <Button fx:id="btMostrarDrawer" maxWidth="Infinity" mnemonicParsing="false" onAction="#mostrarDrawer" styleClass="botonSup" text="☰" BorderPane.alignment="CENTER" />
+            </top>
+            <center>
+                <StackPane fx:id="contenedorBase" prefHeight="400.0" prefWidth="690.0" styleClass="fondoTot" BorderPane.alignment="CENTER" />
+            </center>
+        </BorderPane>
+    </children>
+</StackPane>

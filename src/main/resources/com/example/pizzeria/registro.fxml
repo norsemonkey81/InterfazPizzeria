@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <HBox>
+            <children>
+                <VBox prefWidth="300.0">
+                    <children>
+                        <Label text="Registro">
+                            <VBox.margin>
+                                <Insets left="100.0" right="100.0" top="25.0" />
+                            </VBox.margin>
+                            <font>
+                                <Font name="System Bold" size="24.0" />
+                            </font>
+                     <HBox.margin>
+                        <Insets top="25.0" />
+                     </HBox.margin>
+                        </Label>
+                  <TextField fx:id="txtNomApe" maxWidth="200.0" promptText="Nombre y Apellidos">
+                     <VBox.margin>
+                        <Insets left="50.0" right="50.0" top="20.0" />
+                     </VBox.margin>
+                     <padding>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </padding></TextField>
+                        <TextField fx:id="txtUsr" maxWidth="200.0" promptText="Usuario">
+                            <VBox.margin>
+                                <Insets left="50.0" right="50.0" top="10.0" />
+                            </VBox.margin>
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                  <TextField fx:id="txtCorreo" maxWidth="200.0" promptText="Correo electrónico">
+                     <VBox.margin>
+                        <Insets left="50.0" right="50.0" top="10.0" />
+                     </VBox.margin>
+                  </TextField>
+                        <TextField fx:id="txtContr" maxWidth="200.0" promptText="Contraseña">
+                            <VBox.margin>
+                                <Insets left="50.0" right="50.0" top="10.0" />
+                            </VBox.margin>
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </TextField>
+                  <TextField fx:id="txtConfCont" maxWidth="200.0" promptText="Confirmar Contraseña">
+                     <VBox.margin>
+                        <Insets left="50.0" right="50.0" top="10.0" />
+                     </VBox.margin>
+                  </TextField>
+                        <Button fx:id="btRegistrar" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefWidth="200.0" text="Registrarse">
+                            <VBox.margin>
+                                <Insets left="50.0" top="10.0" />
+                            </VBox.margin>
+                        </Button>
+                        <Button fx:id="btVolver" mnemonicParsing="false" text="Volver al Login">
+                            <VBox.margin>
+                                <Insets left="90.0" right="90.0" top="10.0" />
+                            </VBox.margin>
+                        </Button>
+                    </children>
+                    <HBox.margin>
+                        <Insets />
+                    </HBox.margin>
+                    <VBox.margin>
+                        <Insets />
+                    </VBox.margin></VBox>
+                <VBox prefWidth="250.0">
+                    <children>
+                        <ImageView fitHeight="350.0" fitWidth="250.0" pickOnBounds="true" preserveRatio="true" />
+                    </children></VBox>
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>

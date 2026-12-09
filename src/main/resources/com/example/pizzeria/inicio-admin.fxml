@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane minHeight="400.0" minWidth="690.0" styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.InicioAdminController">
+    <children>
+        <VBox prefHeight="480.0" prefWidth="599.0">
+            <children>
+                <HBox>
+                    <children>
+                        <Label fx:id="txtInicio" minWidth="300.0" text="NOM USR">
+                            <font>
+                                <Font name="System Bold" size="31.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets left="20.0" top="35.0" />
+                            </HBox.margin>
+                        </Label>
+                        <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+                            <HBox.margin>
+                                <Insets bottom="10.0" left="140.0" top="10.0" />
+                            </HBox.margin>
+                        </ImageView>
+                    </children>
+                </HBox>
+                <HBox prefHeight="150.0" prefWidth="200.0">
+                    <children>
+                        <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
+                            <HBox.margin>
+                                <Insets left="55.0" />
+                            </HBox.margin>
+                        </VBox>
+                        <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
+                            <HBox.margin>
+                                <Insets left="20.0" />
+                            </HBox.margin>
+                        </VBox>
+                        <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
+                            <HBox.margin>
+                                <Insets left="20.0" />
+                            </HBox.margin>
+                        </VBox>
+                        <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
+                            <HBox.margin>
+                                <Insets left="20.0" />
+                            </HBox.margin>
+                        </VBox>
+                    </children>
+                </HBox>
+                <ImageView fitHeight="150.0" fitWidth="499.0" pickOnBounds="true" preserveRatio="true">
+                    <viewport>
+                        <Rectangle2D height="150.0" width="499.0" />
+                    </viewport>
+                    <VBox.margin>
+                        <Insets top="20.0" />
+                    </VBox.margin>
+                </ImageView>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

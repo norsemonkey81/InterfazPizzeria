@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="400.0" minWidth="880.0" styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.MenuAdminController">
+   <children>
+      <BorderPane prefHeight="200.0" prefWidth="200.0">
+          <left>
+              <VBox fx:id="drawer" prefHeight="0.0" prefWidth="200.0" styleClass="fondoLat" BorderPane.alignment="CENTER">
+                  <children>
+                      <Button fx:id="btInicio" maxWidth="Infinity" mnemonicParsing="false" onAction="#mostrarInicio" styleClass="botonLat" text="INICIO">
+                          <VBox.margin>
+                              <Insets bottom="10.0" top="100.0" />
+                          </VBox.margin>
+                      </Button>
+                      <Button fx:id="btPizzas" maxWidth="Infinity" mnemonicParsing="false" onAction="#mostrarPizzas" styleClass="botonLat" text="PIZZAS">
+                          <VBox.margin>
+                              <Insets bottom="10.0" />
+                          </VBox.margin>
+                      </Button>
+                      <Button fx:id="btClientes" maxWidth="Infinity" mnemonicParsing="false" styleClass="botonLat" text="CLIENTES">
+                          <VBox.margin>
+                              <Insets bottom="10.0" />
+                          </VBox.margin>
+                      </Button>
+                      <Button fx:id="btTopClientes" maxWidth="Infinity" mnemonicParsing="false" styleClass="botonLat" text="TOP CLIENTES">
+                          <VBox.margin>
+                              <Insets bottom="10.0" />
+                          </VBox.margin>
+                      </Button>
+                      <Button fx:id="btPedidos" maxWidth="Infinity" mnemonicParsing="false" styleClass="botonLat" text="PEDIDOS">
+                          <VBox.margin>
+                              <Insets bottom="10.0" />
+                          </VBox.margin>
+                      </Button>
+                      <Button fx:id="btVolver" maxWidth="Infinity" mnemonicParsing="false" onAction="#regresar" styleClass="botonLat" text="CERRAR SESION">
+                          <VBox.margin>
+                              <Insets />
+                          </VBox.margin></Button>
+                  </children>
+                  <BorderPane.margin>
+                      <Insets />
+                  </BorderPane.margin></VBox>
+          </left>
+          <top>
+              <Button fx:id="btMostrarDrawer" maxWidth="Infinity" mnemonicParsing="false" onAction="#mostrarDrawer" styleClass="botonSup" text="☰" BorderPane.alignment="CENTER" />
+          </top>
+         <center>
+            <StackPane fx:id="contenedorBase" prefHeight="400.0" prefWidth="690.0" styleClass="fondoTot" BorderPane.alignment="CENTER" />
+         </center>
+
+      </BorderPane>
+   </children>
+</StackPane>

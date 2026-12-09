@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="474.6666666666667" prefWidth="499.3333333333333" styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.PizzasAdminController">
+   <children>
+      <VBox maxWidth="Infinity" spacing="20.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="30.0">
+         <children>
+            <HBox>
+               <children>
+                  <Label text="Label">
+                     <font>
+                        <Font size="24.0" />
+                     </font>
+                  </Label>
+               </children></HBox>
+            <TableView fx:id="tablaPizzas">
+              <columns>
+                <TableColumn fx:id="colNombre" minWidth="100.0" prefWidth="75.0" text="Nombre" />
+                <TableColumn fx:id="colPrecio" editable="false" minWidth="100.0" prefWidth="-1.0" text="Precio" />
+                  <TableColumn fx:id="colStock" minWidth="100.0" prefWidth="-1.0" text="Stock" />
+                  <TableColumn fx:id="colAcciones" minWidth="100.0" prefWidth="137.99998982747394" resizable="false" text="Acciones" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
