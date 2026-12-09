@@ -4,43 +4,92 @@ import Entity.PizzeriaEntity;
 import Model.PizzeriaDAO;
 import javafx.collections.FXCollections;
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.control.TableCell;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
-import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.scene.layout.HBox;
 
-public class PizzasAdminController<Pizzas> {
-    PizzeriaDAO pizzeriaDAO;
+import java.sql.SQLException;
 
-    @FXML
-    private TableView<Pizzas> tablaPizzas;
-
-    @FXML
-    private TableColumn<Pizzas, String> colNombre;
-    @FXML
-    private TableColumn<Pizzas, Double> colPrecio;
-    @FXML
-    private TableColumn<Pizzas, Integer> colStock;
-    @FXML
-    private TableColumn<Pizzas, Void> colAcciones;
+public class PizzasAdminController {
+    private PizzeriaDAO pizzeriaDAO;
 
     @FXML
-    private void initalize(PizzeriaEntity pizz){
+    private TableView<PizzeriaEntity> tablaPizzas;
 
-        pizzeriaDAO = new PizzeriaDAO;
-        this.totPizzas = totPizza;
+    @FXML
+    private TableColumn<PizzeriaEntity, String> colNombre;
+    @FXML
+    private TableColumn<PizzeriaEntity, Double> colPrecio;
+    @FXML
+    private TableColumn<PizzeriaEntity, Integer> colStock;
+    @FXML
+    private TableColumn<PizzeriaEntity, Void> colAcciones;
 
-        colNombre.setCellValueFactory(new PropertyValueFactory<>("nombre"));
-        colPrecio.setCellValueFactory(new PropertyValueFactory<>("precio"));
-        colStock.setCellValueFactory(new PropertyValueFactory<>("stock"));
-        colAcciones.setCellValueFactory(new PropertyValueFactory<>("acciones"));
 
-        tablaPizzas.setItems();
+    @FXML
+    private void initialize() {
+        pizzeriaDAO = new PizzeriaDAO();
 
-        tablaPizzas.setColumnResizePolicy(
-                TableView.CONSTRAINED_RESIZE_POLICY_ALL_COLUMNS
-        );
+
+        /*
+        -celda -> ... es una función lambda. JavaFX
+         le entrega una celda que contiene los datos de una fila.
+
+        -new SimpleStringProperty(...) convierte ese String
+         en una propiedad observable que JavaFX puede usar para mostrarlo en la tabla.
+         */
+        colNombre.setCellValueFactory(
+                celda -> new javafx.beans.property.SimpleStringProperty(
+                        celda.getValue().getNomPiz()));
+
+        colPrecio.setCellValueFactory(
+                celda -> new javafx.beans.property.SimpleObjectProperty<>(
+                        celda.getValue().getPrecioPiz()));
+
+        colStock.setCellValueFactory(
+                celda -> new javafx.beans.property.SimpleObjectProperty<>(
+                        celda.getValue().getStockPiz()));
+
+
+        configurarBotones();
+
+        try {
+            tablaPizzas.setItems(
+                    FXCollections.observableArrayList(pizzeriaDAO.listarPizzas()));
+
+            } catch (SQLException e) {
+            e.printStackTrace();
+
+        }
     }
 
+    private void configurarBotones() {
+        colAcciones.setCellFactory(columna -> new TableCell<>() {
+            private final Button editar = new Button("Editar");
+            private final Button borrar = new Button("Borrar");
+            private final HBox botones = new HBox(5, editar, borrar);
 
+            {
+                editar.setOnAction(event -> {
+                    PizzeriaEntity pizza = getTableView()
+                            .getItems().get(getIndex());
+                    // TODO: abrir la edición de esta pizza
+                });
 
+                borrar.setOnAction(event -> {
+                    PizzeriaEntity pizza = getTableView()
+                            .getItems().get(getIndex());
+                    // TODO: borrar esta pizza
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean vacio) {
+                super.updateItem(item, vacio);
+                setGraphic(vacio ? null : botones);
+            }
+        });
+    }
 }

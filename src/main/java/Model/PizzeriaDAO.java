@@ -4,6 +4,8 @@ import Entity.PizzeriaEntity;
 
 import java.sql.*;
 import java.sql.Connection;
+import java.util.ArrayList;
+import java.util.List;
 
 public class PizzeriaDAO {
 
@@ -34,7 +36,25 @@ public class PizzeriaDAO {
         return pzz;
     }
 
-    
+    public List<PizzeriaEntity> listarPizzas() throws SQLException {
+        String sql = "SELECT nombre, precio, stock FROM tpizzas";
+        List<PizzeriaEntity> pizzas = new ArrayList<>();
+
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+                PizzeriaEntity pizza = new PizzeriaEntity();
+                pizza.setNomPiz(rs.getString("nombre"));
+                pizza.setPrecioPiz(rs.getDouble("precio"));
+                pizza.setStockPiz(rs.getInt("stock"));
+                pizzas.add(pizza);
+            }
+        }
+
+        return pizzas;
+    }
 
 
 }

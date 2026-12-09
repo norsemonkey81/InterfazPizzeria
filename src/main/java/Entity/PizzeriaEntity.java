@@ -15,7 +15,7 @@ public class PizzeriaEntity {
     private String contra;
     private String tipo;
     private Double precios;
-    private int stock;
+
     private String nomPiz;
     private double precioPiz;
     private int stockPiz;

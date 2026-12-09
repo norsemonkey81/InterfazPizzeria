@@ -10,18 +10,18 @@
          <children>
             <HBox>
                <children>
-                  <Label text="Label">
+                  <Label text="Gestion de Pizzas">
                      <font>
                         <Font size="24.0" />
                      </font>
                   </Label>
                </children></HBox>
-            <TableView fx:id="tablaPizzas">
+            <TableView fx:id="tablaPizzas" styleClass="colorTabla">
               <columns>
-                <TableColumn fx:id="colNombre" minWidth="100.0" prefWidth="75.0" text="Nombre" />
+                <TableColumn fx:id="colNombre" editable="false" minWidth="100.0" prefWidth="75.0" text="Nombre" />
                 <TableColumn fx:id="colPrecio" editable="false" minWidth="100.0" prefWidth="-1.0" text="Precio" />
-                  <TableColumn fx:id="colStock" minWidth="100.0" prefWidth="-1.0" text="Stock" />
-                  <TableColumn fx:id="colAcciones" minWidth="100.0" prefWidth="137.99998982747394" resizable="false" text="Acciones" />
+                  <TableColumn fx:id="colStock" editable="false" minWidth="100.0" prefWidth="-1.0" text="Stock" />
+                  <TableColumn fx:id="colAcciones" editable="false" minWidth="0.0" prefWidth="108.00003051757812" resizable="false" text="Acciones" />
               </columns>
             </TableView>
          </children>

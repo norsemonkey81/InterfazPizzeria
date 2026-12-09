@@ -33,21 +33,69 @@
                             <HBox.margin>
                                 <Insets left="55.0" />
                             </HBox.margin>
+                     <children>
+                        <Label fx:id="cantPizzas" text="Label">
+                           <VBox.margin>
+                              <Insets bottom="15.0" left="35.0" top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label text="Pizzas">
+                           <VBox.margin>
+                              <Insets left="33.0" />
+                           </VBox.margin>
+                        </Label>
+                     </children>
                         </VBox>
                         <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
                             <HBox.margin>
                                 <Insets left="20.0" />
                             </HBox.margin>
+                     <children>
+                        <Label fx:id="cantClientes" text="Label">
+                           <VBox.margin>
+                              <Insets bottom="15.0" left="35.0" top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label text="Clientes">
+                           <VBox.margin>
+                              <Insets left="30.0" />
+                           </VBox.margin>
+                        </Label>
+                     </children>
                         </VBox>
                         <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
                             <HBox.margin>
                                 <Insets left="20.0" />
                             </HBox.margin>
+                     <children>
+                        <Label fx:id="cantPedidos" text="Label">
+                           <VBox.margin>
+                              <Insets bottom="15.0" left="35.0" top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label text="Pedidos">
+                           <VBox.margin>
+                              <Insets left="27.0" />
+                           </VBox.margin>
+                        </Label>
+                     </children>
                         </VBox>
                         <VBox prefHeight="200.0" prefWidth="100.0" styleClass="vboxOpcion">
                             <HBox.margin>
                                 <Insets left="20.0" />
                             </HBox.margin>
+                     <children>
+                        <Label fx:id="dineroDisp" text="Label">
+                           <VBox.margin>
+                              <Insets bottom="15.0" left="35.0" top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Label text="Disponible">
+                           <VBox.margin>
+                              <Insets left="20.0" />
+                           </VBox.margin>
+                        </Label>
+                     </children>
                         </VBox>
                     </children>
                 </HBox>
