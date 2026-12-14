@@ -61,19 +61,13 @@ public class MenuUsuarioController {
 
 
     @FXML
-    private void mostrarCarta() {
-
-        cargarVista("/com/example/pizzeria/pizzas-user.fxml");
-
-    }
-
-    @FXML
     private void mostrarInicio() {
-
         cargarVista("/com/example/pizzeria/inicio-user.fxml");
-
     }
-
+    @FXML
+    private void mostrarCarta(){
+        cargarVista("/com/example/pizzeria/carta.fxml");
+    }
 
     public void regresar(ActionEvent actionEvent) throws IOException {
         Generales.cambiarVentana(actionEvent, "Login.fxml", "login");

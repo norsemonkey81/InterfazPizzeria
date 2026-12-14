@@ -37,7 +37,7 @@ public class PizzeriaDAO {
     }
 
     public List<PizzeriaEntity> listarPizzas() throws SQLException {
-        String sql = "SELECT nombre, precio, descripcion, activa FROM tpizzas";
+        String sql = "SELECT nombre, precio, descripcion,activa FROM tpizzas";
         List<PizzeriaEntity> pizzas = new ArrayList<>();
 
         try (Connection con = conexionBD.abrirConexion();
@@ -58,4 +58,49 @@ public class PizzeriaDAO {
     }
 
 
-}
+    public int obtenerNumPizzas() throws SQLException {
+
+        String sql = "Select count(*) from tpizzas";
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            rs.next();
+            return rs.getInt(1);
+        }
+    }
+
+    public int obtenerNumClientes() throws SQLException {
+        String sql = "Select count(*) from tusuarios where tipo like'Usuario'";
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            rs.next();
+            return rs.getInt(1);
+        }
+    }
+    public List<PizzeriaEntity> listarPizzasCarta() throws SQLException {
+        String sql = "SELECT id, nombre, precio, descripcion, activa, imagen FROM tpizzas";
+        List<PizzeriaEntity> pizzas = new ArrayList<>();
+
+        try (Connection con = conexionBD.abrirConexion();
+             PreparedStatement ps = con.prepareStatement(sql);
+             ResultSet rs = ps.executeQuery()) {
+
+            while (rs.next()) {
+                PizzeriaEntity pizza = new PizzeriaEntity();
+
+                pizza.setNomPiz(rs.getString("nombre"));
+                pizza.setPrecioPiz(rs.getDouble("precio"));
+                pizza.setDescripcionPiz(rs.getString("descripcion"));
+                pizza.setImagenPizz(rs.getString("imagen"));
+                pizza.setActivaPiz(rs.getBoolean("activa"));
+                pizzas.add(pizza);
+            }
+        }
+
+        return pizzas;
+    }
+    }
+

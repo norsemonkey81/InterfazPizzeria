@@ -20,4 +20,5 @@ public class PizzeriaEntity {
     private double precioPiz;
     private String descripcionPiz;
     private boolean activaPiz;
+    private String imagenPizz;
 }
