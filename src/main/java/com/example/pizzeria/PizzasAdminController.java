@@ -23,7 +23,9 @@ public class PizzasAdminController {
     @FXML
     private TableColumn<PizzeriaEntity, Double> colPrecio;
     @FXML
-    private TableColumn<PizzeriaEntity, Integer> colStock;
+    private TableColumn<PizzeriaEntity, String> colDescripcion;
+    @FXML
+    private TableColumn<PizzeriaEntity, Boolean>colActiva;
     @FXML
     private TableColumn<PizzeriaEntity, Void> colAcciones;
 
@@ -48,9 +50,13 @@ public class PizzasAdminController {
                 celda -> new javafx.beans.property.SimpleObjectProperty<>(
                         celda.getValue().getPrecioPiz()));
 
-        colStock.setCellValueFactory(
-                celda -> new javafx.beans.property.SimpleObjectProperty<>(
-                        celda.getValue().getStockPiz()));
+        colDescripcion.setCellValueFactory(
+                celda -> new javafx.beans.property.SimpleStringProperty(
+                        celda.getValue().getDescripcionPiz()));
+
+        colActiva.setCellValueFactory(
+                celda -> new javafx.beans.property.SimpleBooleanProperty(
+                        celda.getValue().isActivaPiz()));//Por que coño das error?
 
 
         configurarBotones();

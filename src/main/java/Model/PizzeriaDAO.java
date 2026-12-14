@@ -37,7 +37,7 @@ public class PizzeriaDAO {
     }
 
     public List<PizzeriaEntity> listarPizzas() throws SQLException {
-        String sql = "SELECT nombre, precio, stock FROM tpizzas";
+        String sql = "SELECT nombre, precio, descripcion, activa FROM tpizzas";
         List<PizzeriaEntity> pizzas = new ArrayList<>();
 
         try (Connection con = conexionBD.abrirConexion();
@@ -48,7 +48,8 @@ public class PizzeriaDAO {
                 PizzeriaEntity pizza = new PizzeriaEntity();
                 pizza.setNomPiz(rs.getString("nombre"));
                 pizza.setPrecioPiz(rs.getDouble("precio"));
-                pizza.setStockPiz(rs.getInt("stock"));
+                pizza.setDescripcionPiz(rs.getString("Descripcion"));
+                pizza.setActivaPiz(rs.getBoolean("Activa"));
                 pizzas.add(pizza);
             }
         }

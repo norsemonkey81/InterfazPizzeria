@@ -18,6 +18,6 @@ public class PizzeriaEntity {
 
     private String nomPiz;
     private double precioPiz;
-    private int stockPiz;
-
+    private String descripcionPiz;
+    private boolean activaPiz;
 }

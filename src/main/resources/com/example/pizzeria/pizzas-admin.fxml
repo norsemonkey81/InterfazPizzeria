@@ -20,7 +20,8 @@
               <columns>
                 <TableColumn fx:id="colNombre" editable="false" minWidth="100.0" prefWidth="75.0" text="Nombre" />
                 <TableColumn fx:id="colPrecio" editable="false" minWidth="100.0" prefWidth="-1.0" text="Precio" />
-                  <TableColumn fx:id="colStock" editable="false" minWidth="100.0" prefWidth="-1.0" text="Stock" />
+                  <TableColumn fx:id="colDescripcion" editable="false" minWidth="100.0" prefWidth="-1.0" text="Descripcion" />
+                  <TableColumn fx:id="colActiva" prefWidth="75.0" text="Activa" />
                   <TableColumn fx:id="colAcciones" editable="false" minWidth="0.0" prefWidth="108.00003051757812" resizable="false" text="Acciones" />
               </columns>
             </TableView>
