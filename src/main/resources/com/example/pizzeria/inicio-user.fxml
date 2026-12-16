@@ -39,7 +39,7 @@
                      <children>
                         <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
                            <VBox.margin>
-                              <Insets left="25.0" top="20.0" />
+                              <Insets left="60.0" right="60.0" top="20.0" />
                            </VBox.margin>
                         </ImageView>
                         <Label text="Nuestra Carta">
@@ -52,14 +52,14 @@
                         </Label>
                      </children>
                         </VBox>
-                        <VBox prefHeight="30.0" styleClass="vboxOpcion">
+                        <VBox prefHeight="30.0" prefWidth="172.66666666666666" styleClass="vboxOpcion">
                             <HBox.margin>
                                 <Insets bottom="10.0" left="40.0" right="10.0" top="10.0" />
                             </HBox.margin>
                      <children>
                         <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
                            <VBox.margin>
-                              <Insets left="25.0" top="20.0" />
+                              <Insets left="60.0" right="60.0" top="20.0" />
                            </VBox.margin>
                         </ImageView>
                         <Label text="Mis Pedidos">
@@ -67,19 +67,19 @@
                               <Font name="System Bold" size="23.0" />
                            </font>
                            <VBox.margin>
-                              <Insets left="10.0" right="10.0" top="20.0" />
+                              <Insets left="20.0" right="10.0" top="20.0" />
                            </VBox.margin>
                         </Label>
                      </children>
                         </VBox>
-                        <VBox prefHeight="30.0" styleClass="vboxOpcion">
+                        <VBox prefHeight="30.0" prefWidth="172.66666666666666" styleClass="vboxOpcion">
                             <HBox.margin>
                                 <Insets bottom="10.0" left="40.0" right="40.0" top="10.0" />
                             </HBox.margin>
                      <children>
                         <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
                            <VBox.margin>
-                              <Insets left="25.0" top="20.0" />
+                              <Insets left="60.0" right="60.0" top="20.0" />
                            </VBox.margin>
                         </ImageView>
                         <Label text="Mi Perfil">
@@ -87,7 +87,7 @@
                               <Font name="System Bold" size="23.0" />
                            </font>
                            <VBox.margin>
-                              <Insets left="10.0" right="10.0" top="20.0" />
+                              <Insets bottom="20.0" left="40.0" right="20.0" top="20.0" />
                            </VBox.margin>
                         </Label>
                      </children>

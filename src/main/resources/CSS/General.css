@@ -1,8 +1,8 @@
 .vboxOpcion{
     -fx-background-radius: 15px;
     -fx-background-color: rgb(255, 207, 171);
-    -fx-color: aqua;
-
+    -fx-border-color: darkred;
+    -fx-border-radius: 15px;
 }
 
 .botonLat{
@@ -15,7 +15,18 @@
     -fx-cursor: hand;
 
 }
+.boton-comprar {
+    -fx-background-color: darkred;
+    -fx-text-fill: white;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
 
+.boton-comprar:hover {
+    -fx-cursor: hand;
+    -fx-text-fill: black;
+    -fx-background-color: #ff8a24;
+}
 
 .fondoTot{
     -fx-background-color: rgb(255, 253, 196);

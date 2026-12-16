@@ -6,19 +6,23 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.LoginController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.LoginController">
    <children>
-      <HBox>
+      <HBox styleClass="fondoTot" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
-            <VBox prefWidth="250.0">
+            <VBox styleClass="fondoLat" HBox.hgrow="ALWAYS">
                <children>
-                  <ImageView fitHeight="350.0" fitWidth="250.0" pickOnBounds="true" preserveRatio="true" />
-               </children></VBox>
-            <VBox prefWidth="300.0">
+                  <ImageView pickOnBounds="true" preserveRatio="true" />
+               </children>
+               <HBox.margin>
+                  <Insets right="30.0" />
+               </HBox.margin>
+            </VBox>
+           <VBox HBox.hgrow="ALWAYS">
                <children>
                   <Label text="INICIAR SESION">
                      <VBox.margin>
-                        <Insets left="60.0" top="50.0" />
+                        <Insets left="60.0" top="100.0" />
                      </VBox.margin>
                      <font>
                         <Font name="System Bold" size="24.0" />
@@ -40,7 +44,7 @@
                         <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
                      </padding>
                   </TextField>
-                  <Button fx:id="btEntrar" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#comprobarCredenciales" prefWidth="200.0" text="Entrar">
+                  <Button fx:id="btEntrar" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#comprobarCredenciales" prefWidth="200.0" styleClass="boton-comprar" text="Entrar">
                      <VBox.margin>
                         <Insets left="50.0" top="10.0" />
                      </VBox.margin>
@@ -53,7 +57,7 @@
                         <Insets left="50.0" right="50.0" />
                      </padding>
                   </Label>
-                  <Button fx:id="btRegistrar" mnemonicParsing="false" text="Registrarse">
+                  <Button fx:id="btRegistrar" mnemonicParsing="false" onAction="#registrar" styleClass="boton-comprar" text="Registrarse">
                      <VBox.margin>
                         <Insets left="105.0" right="105.0" top="10.0" />
                      </VBox.margin>

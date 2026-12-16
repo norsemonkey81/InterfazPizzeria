@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
 <AnchorPane styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pizzeria.CartaControllerService">
 
     <children>
-        <ScrollPane fitToWidth="true">
+        <ScrollPane fitToWidth="true" styleClass="fondoTot">
             <content>
-                <VBox fx:id="contenedorFilas" spacing="15" styleClass="vboxOpcion" />
+                <VBox fx:id="contenedorFilas" spacing="10" styleClass="fondoTot" />
             </content>
         </ScrollPane>
     </children>
+   <padding>
+      <Insets bottom="0" left="0" right="0" top="0" />
+   </padding>
 </AnchorPane>

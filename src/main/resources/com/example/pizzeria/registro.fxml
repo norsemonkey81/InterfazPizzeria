@@ -6,11 +6,11 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" styleClass="fondoTot" stylesheets="@../../../CSS/General.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
     <children>
-        <HBox>
+        <HBox AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
             <children>
-                <VBox prefWidth="300.0">
+                <VBox HBox.hgrow="ALWAYS">
                     <children>
                         <Label text="Registro">
                             <VBox.margin>
@@ -56,26 +56,26 @@
                         <Insets left="50.0" right="50.0" top="10.0" />
                      </VBox.margin>
                   </TextField>
-                        <Button fx:id="btRegistrar" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefWidth="200.0" text="Registrarse">
+                        <Button fx:id="btRegistrar" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefWidth="200.0" styleClass="boton-comprar" text="Registrarse">
                             <VBox.margin>
                                 <Insets left="50.0" top="10.0" />
                             </VBox.margin>
                         </Button>
-                        <Button fx:id="btVolver" mnemonicParsing="false" text="Volver al Login">
+                        <Button fx:id="btVolver" mnemonicParsing="false" styleClass="boton-comprar" text="Volver al Login">
                             <VBox.margin>
                                 <Insets left="90.0" right="90.0" top="10.0" />
                             </VBox.margin>
                         </Button>
                     </children>
                     <HBox.margin>
-                        <Insets />
+                        <Insets bottom="10.0" left="300.0" right="2.0" top="50.0" />
                     </HBox.margin>
                     <VBox.margin>
                         <Insets />
                     </VBox.margin></VBox>
-                <VBox prefWidth="250.0">
+                <VBox styleClass="fondoLat" HBox.hgrow="ALWAYS">
                     <children>
-                        <ImageView fitHeight="350.0" fitWidth="250.0" pickOnBounds="true" preserveRatio="true" />
+                        <ImageView pickOnBounds="true" preserveRatio="true" VBox.vgrow="ALWAYS" />
                     </children></VBox>
             </children>
         </HBox>

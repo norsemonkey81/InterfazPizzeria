@@ -6,6 +6,7 @@ import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
@@ -77,18 +78,23 @@ public class CartaControllerService implements Initializable {
         Label descripcion = new Label(pizza.getDescripcionPiz());
         descripcion.setWrapText(true);
 
+        Button comprar = new Button("Comprar");
+        comprar.getStyleClass().add("boton-comprar");
+
+        comprar.setOnAction(event -> {
+            // "pizza" es la pizza asociada a esta tarjeta.
+            System.out.println("Comprar");
+
+            // Aquí puedes llamar al metodo que añada la pizza al pedido
+        });
+
         Label precio = new Label(String.format("%.2f €", pizza.getPrecioPiz()));
 
-        VBox tarjeta = new VBox(8, imagen, nombre, precio, descripcion);
+        VBox tarjeta = new VBox(10, imagen, nombre, precio, descripcion, comprar);
         tarjeta.setAlignment(Pos.TOP_CENTER);
-        tarjeta.setPadding(new Insets(12));
+        tarjeta.setPadding(new Insets(10));
         tarjeta.setPrefWidth(200);
-        tarjeta.setStyle(
-                "-fx-border-color: #cccccc;" +
-                        "-fx-border-radius: 8;" +
-                        "-fx-background-radius: 8;"
-        );
-
+        tarjeta.getStyleClass().add("vboxOpcion");
         return tarjeta;
     }
 }
